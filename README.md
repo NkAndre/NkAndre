@@ -62,7 +62,7 @@ Desenvolvedor Back-end com foco no ecossistema Java, utilizando Spring Boot,Pyth
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,pycharm,idea,docker,postman,git" />
+    <img src="https://skillicons.dev/icons?i=vscode,pycharm,idea,aws,docker,postman,git" />
   </a>
 </p>
 
